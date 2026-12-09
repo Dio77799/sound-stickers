@@ -1,6 +1,7 @@
 # Contributing
 
-Thanks for helping. A few rules keep the project small and easy to review:
+Thanks for helping. First time contributing? You are welcome here. Small steps are fine, and we will help you get
+to the finish. A few rules keep the project small and easy to review:
 
 1. **No dependencies and no build step.** Plain HTML, CSS and ES modules. If something truly needs a library,
    open an issue first.
@@ -10,6 +11,12 @@ Thanks for helping. A few rules keep the project small and easy to review:
    `npm test`. Every fix comes with a test that fails without it.
 4. **Text goes in `src/i18n.js`**, in English and Spanish.
 5. Small pull requests, one change each.
+
+## How to take an issue
+
+An issue labeled `good first issue` or `help wanted` is open to anyone. Comment that you are taking it and start,
+no need to wait for approval. If you go quiet for two weeks, someone else can pick it up. A new idea starts with an
+issue, so we agree on the approach before you write code.
 
 ## Ideas to start with
 

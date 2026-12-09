@@ -1,0 +1,23 @@
+name: Idea or feature
+description: Something Sound Stickers could do. Ideas start with an issue, so we agree before you write code.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What and why
+      description: What you would like to make, and who it helps.
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How you would do it
+      description: Optional. The files you would touch, for example `src/sticker.js` or `src/audio.js`.
+  - type: checkboxes
+    id: check
+    attributes:
+      label: Before you send
+      options:
+        - label: I searched the open issues and this is not already there.
+          required: true
